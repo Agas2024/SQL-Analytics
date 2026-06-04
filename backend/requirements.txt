@@ -1,0 +1,15 @@
+fastapi
+uvicorn
+sqlalchemy
+pymysql
+python-dotenv
+pydantic
+pydantic-settings
+langchain
+langgraph
+langchain-google-genai
+google-generativeai
+faiss-cpu
+python-multipart
+pandas
+numpy

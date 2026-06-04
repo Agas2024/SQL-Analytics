@@ -1,0 +1,65 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pdb
+.python-version
+env/
+venv/
+.venv/
+
+# Virtual environment
+venv/
+.env/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# macOS
+.DS_Store
+
+# node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite
+dist/
+
+# Python env and secrets
+*.env
+.env
+
+# SQLite
+*.sqlite3
+*.db
+
+# Local runtime files
+*.log
+
+# Faiss index
+backend/vectorstore/faiss_index/index.faiss
+
+# Build and cache
+*.egg-info/
+build/
+dist/
+.eggs/
+
+# JetBrains
+*.iml
+.idea/
+
+# OS generated files
+Thumbs.db
+Desktop.ini
